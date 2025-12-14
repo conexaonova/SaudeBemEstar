@@ -1,0 +1,7 @@
+{
+  "name": "Analisador de Bem-Estar Facial",
+  "description": "Utilize sua câmera para uma análise facial inteligente. Nosso sistema especialista em bem-estar avalia sinais de cansaço, ansiedade, saúde da pele e postura para fornecer recomendações personalizadas e promover um estilo de vida mais saudável.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
